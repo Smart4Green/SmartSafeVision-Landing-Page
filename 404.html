@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Smart Safe Vision</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="This page could not be found. Go back to the Smart Safe Vision home page.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-white.png">
+<link rel="icon" href="img/favicon-white.ico" sizes="any">
+<link rel="apple-touch-icon" href="img/favicon-white-180.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <span class="loader__vh">Loading</span>
+  <div class="loader__box" aria-hidden="true">
+    <i class="loader__br loader__br--1"></i><i class="loader__br loader__br--2"></i><i class="loader__br loader__br--3"></i><i class="loader__br loader__br--4"></i>
+    <i class="loader__ring"></i>
+    <img src="img/brand-icon-sm.webp" alt="" width="56" height="56">
+  </div>
+</div>
+<noscript><style>.loader{display:none!important}</style></noscript>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Smart Safe Vision, home"><img src="img/brand-icon-sm.webp" alt="" width="28" height="28"><span class="title-4">Smart Safe Vision</span></a>
+  <div class="nav__tools">
+    <a class="btn btn--sm button-sm" href="index.html" data-l="en">Back to home</a>
+    <a class="btn btn--sm button-sm" href="index-fr.html" data-l="fr" hidden>Retour à l'accueil</a>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode"><i class="ph ph-moon" aria-hidden="true"></i><i class="ph ph-sun" aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="nf">
+    <div class="wrap nf__grid">
+      <div class="nf__copy">
+        <h1 class="heading-1">
+          <span data-l="en">This page is not on our cameras</span>
+          <span data-l="fr" hidden>Cette page n'est sur aucune de nos caméras</span>
+        </h1>
+        <p class="lead">
+          <span data-l="en">The link may be broken, or the page has moved. Let's take you back to something we can see.</span>
+          <span data-l="fr" hidden>Le lien est peut-être cassé, ou la page a été déplacée. Revenons à quelque chose que nous voyons.</span>
+        </p>
+        <div class="nf__actions">
+          <a class="btn button-md" href="index.html" data-l="en">Back to home<i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn button-md" href="index-fr.html" data-l="fr" hidden>Retour à l'accueil<i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn--ghost button-md" href="use-cases.html" data-l="en">Browse use cases</a>
+          <a class="btn btn--ghost button-md" href="use-cases-fr.html" data-l="fr" hidden>Voir les cas d'usage</a>
+        </div>
+      </div>
+      <div class="nf__view" aria-hidden="true">
+        <div class="nf__hud"><b><i></i>REC</b><span>CAM 404</span></div>
+        <div class="nf__num">404</div>
+        <div class="nf__box"><span data-l="en">Page not found</span><span data-l="fr" hidden>Page introuvable</span></div>
+        <i class="nf__scan"></i>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="nf__foot body-6">&copy; 2026 Smart Safe Vision. Created by Smart For Green.</footer>
+
+<script src="js/main.js"></script>
+<script>
+(function () {
+  var fr = /^fr/i.test(navigator.language || '');
+  try { var q = new URLSearchParams(location.search).get('lang'); if (q) fr = q === 'fr'; } catch (e) {}
+  if (!fr) return;
+  document.documentElement.lang = 'fr';
+  document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.dataset.l !== 'fr'; });
+  document.title = 'Page introuvable | Smart Safe Vision';
+})();
+</script>
+</body>
+</html>
